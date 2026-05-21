@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Bridgerton Fashion Project</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="intro-video" id="introVideo">
+    <video id="openingVideo" autoplay muted playsinline>
+      <source src="assets/intro.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-title">
+      <h1>The Language of Dress</h1>
+      <p>A Bridgerton Fashion Project</p>
+    </div>
+  </div>
+
+  <main id="mainContent" class="hidden-content">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Torna alla home">The Language of Dress</a>
+
+      <nav aria-label="Pagine del sito">
+        <a href="famiglie.html">Famiglie</a>
+        <a href="differenze.html">Differenze</a>
+        <a href="gioielli.html">Gioielli</a>
+        <a href="regencycore.html">Regency Core</a>
+        <a href="fonti.html">Fonti</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <img src="assets/regency-hero.png" alt="Editoriale moda Regency con abiti eleganti in una sala da ballo" />
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="kicker">Moda e Cultura d’Impresa</p>
+
+        <h1>Bridgerton e il linguaggio dell’abito</h1>
+
+        <p class="subtitle">
+          Un progetto digitale ispirato all’estetica editoriale della moda, pensato per analizzare
+          Bridgerton attraverso costumi, cromie, gioielli, status sociale e tendenze Regencycore contemporanee.
+        </p>
+
+        <div class="participants" aria-label="Partecipanti al progetto">
+          <span>Partecipanti</span>
+          <strong>Ilaria Botalla</strong>
+          <strong>Luce Marola</strong>
+          <strong>Suami Conserva</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-band">
+      <p class="section-label">Concept</p>
+      <h2>Non la trama, ma il linguaggio dei vestiti.</h2>
+
+      <p>
+        Il progetto osserva Bridgerton come archivio visivo: la silhouette a vita impero,
+        la palette delle famiglie, l’uso sociale dei gioielli e la trasformazione dello stile Regency
+        in un’estetica contemporanea, acquistabile e riconoscibile anche nelle passerelle e nei brand di lusso.
+      </p>
+    </section>
+
+    <section class="queen-judgment">
+      <div class="judgment-intro">
+        <p class="section-label">Esperienza interattiva</p>
+        <h2>The Queen’s Judgment</h2>
+        <p>
+          Crea il tuo codice visivo Regency e scopri come la Regina Charlotte leggerebbe
+          il tuo status sociale attraverso colore, tessuto e accessori.
+        </p>
+      </div>
+
+      <div class="judgment-layout">
+        <div class="judgment-controls">
+          <div class="choice-group">
+            <h3>Colore dominante</h3>
+            <button data-type="color" data-value="bridgerton">Azzurro</button>
+            <button data-type="color" data-value="featherington">Giallo</button>
+            <button data-type="color" data-value="queen">Oro</button>
+            <button data-type="color" data-value="modiste">Nero</button>
+          </div>
+
+          <div class="choice-group">
+            <h3>Tessuto</h3>
+            <button data-type="fabric" data-value="silk">Seta</button>
+            <button data-type="fabric" data-value="velvet">Velluto</button>
+            <button data-type="fabric" data-value="lace">Pizzo</button>
+            <button data-type="fabric" data-value="cotton">Cotone</button>
+          </div>
+
+          <div class="choice-group">
+            <h3>Accessorio</h3>
+            <button data-type="accessory" data-value="pearls">Perle</button>
+            <button data-type="accessory" data-value="tiara">Tiara</button>
+            <button data-type="accessory" data-value="gloves">Guanti</button>
+            <button data-type="accessory" data-value="mask">Maschera</button>
+          </div>
+
+          <button class="judge-button" id="judgeButton">Presentati alla Regina</button>
+        </div>
+
+        <div class="judgment-result" id="judgmentResult">
+          <div class="queen-face">
+            <img id="queenFace" src="assets/queen-neutral.jpg" alt="Giudizio della Regina Charlotte">
+          </div>
+
+          <div class="judgment-text" id="judgmentText">
+            <p class="judgment-kicker">In attesa del giudizio</p>
+            <h3>La Regina osserva il tuo look.</h3>
+            <p>
+              Scegli colore, tessuto e accessorio: ogni dettaglio modificherà
+              la tua posizione simbolica nel ton.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>The Language of Dress</p>
+      <p>Progetto universitario – Moda e Cultura d’Impresa</p>
+      <p>A.A. 2025/2026</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
